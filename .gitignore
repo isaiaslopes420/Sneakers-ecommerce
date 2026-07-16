@@ -1,0 +1,46 @@
+# === Sistema Operacional ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+ 
+# === Editores / IDEs ===
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+ 
+# === Dependências ===
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+ 
+# === Build / Output ===
+dist/
+build/
+out/
+*.log
+.next/
+.nuxt/
+ 
+# === Variáveis de ambiente / segredos ===
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+ 
+# === Cache ===
+.cache/
+.parcel-cache/
+*.tmp
+*.temp
+ 
+# === Testes / Cobertura ===
+coverage/
+.pytest_cache/
+.nyc_output/
