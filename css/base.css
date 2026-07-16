@@ -1,0 +1,23 @@
+body{
+    font-family: "Kumbh Sans", sans-serif;
+}
+
+button{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon{
+    background-color: transparent;
+    border: none;
+}
+
+.arrow-icon{
+    background-color: var(--color-neutral-white);
+    border: 1px solid var(--color-neutral-white);
+    border-radius: 50%;
+    width: 10%;
+    aspect-ratio: 1 / 1; /* forces height to be the same as width */
+}

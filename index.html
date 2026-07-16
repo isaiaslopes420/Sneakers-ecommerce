@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/tokens.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="navbar-left">
+                <button class="icon"><img src="./assets/icon-menu.svg" id="mobile-menu" alt="Open Menu"></button>
+                <img id="logo" src="./assets/logo.svg" alt="">
+            </div>
+            <div class="navbar-right">
+                <button class="icon"><img src="./assets/icon-cart.svg" id="cart" alt="Shopping Cart"></button>
+                <img id="avatar" src="./assets/image-avatar.png" alt="">
+            </div>
+        </nav>
+            <div class="cart active">
+                <div class="cart-title">
+                    <p>Cart</p>
+                </div>
+                <div class="cart-content">
+                    <p class="cart-empty">Your cart is empty.</p>
+                </div>
+            </div>
+    </header>
+
+    <main>
+
+        <div class="product-banner">
+            <img id="shoes-banner" src="./assets/image-product-1.jpg" alt="Our Product">
+            <button class="arrow-icon next"><img src="./assets/icon-next.svg" alt="Next image"></button>
+            <button class="arrow-icon previous"><img src="./assets/icon-previous.svg" alt="Previous image"></button>
+        </div>
+
+        <div class="product-info">
+            <p class="company-name">Sneaker Company</p>
+            <h1 class="product-name">Fall Limited Edition Sneakers</h1> 
+            <p class="product-description">These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+
+            <div class="price-tag">
+                <div class="actual-price">
+                    <h2 class="price">$125.00</h2>
+                    <p class="sale-percentual">50%</p>
+                </div>
+                <p class="old-price">$250.00</p>
+            </div>
+        </div>
+
+        <div class="cart-section btn">
+            <div class="cart-quantity">
+                <button><img src="./assets/icon-minus.svg" alt="Remove 1"></button>
+                <p class="quantity-counter">0</p>
+                <button><img src="./assets/icon-plus.svg" alt="Add 1"></button>
+            </div>
+
+            <button class="add-to-cart-btn"><span class="cart-icon" aria-hidden="true"></span>Add to cart</button>
+            
+        </div>  
+    </main>
+
+    <script src="./javascript/index.js"></script>
+</body>
+</html>
